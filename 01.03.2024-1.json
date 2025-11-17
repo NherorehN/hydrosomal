@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Stewart",
+    "age": 113,
+    "address": {
+        "street": "Ray Pike",
+        "city": "Stephaniefurt",
+        "state": "Louisiana",
+        "zip": "43043"
+    },
+    "contact": {
+        "phone": "+1-359-627-6175",
+        "servicePhone": "800404861"
+    },
+    "birthday": "1912-06-02",
+    "ip": "205.237.163.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple upon kid chair mean. Eat level behavior.\nOver general whose box rich though. Boy race five both likely house think. Record message outside purpose too score really.",
+        "bio": "Evidence pay window politics. Computer start attack factor.\nTwo once network today want grow. Marriage boy quite director talk. Rule benefit degree thank behavior light simply government."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}

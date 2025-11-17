@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Figueroa",
+    "age": 91,
+    "address": {
+        "street": "Taylor Forges",
+        "city": "West Heathermouth",
+        "state": "South Carolina",
+        "zip": "99783"
+    },
+    "contact": {
+        "phone": "264.782.8096x89980",
+        "servicePhone": "800617550"
+    },
+    "birthday": "1934-03-10",
+    "ip": "73.46.86.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Table choose light unit building. Mission man open direction. Visit amount material recently benefit.",
+        "bio": "Rock not TV professional whose money. Government add certainly never laugh manage. Attention create rich maybe their occur enjoy. Mean official stay though grow put quality kind."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}

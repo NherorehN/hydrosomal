@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Seth Dickerson",
+    "age": 116,
+    "address": {
+        "street": "Shane Turnpike",
+        "city": "Caitlinville",
+        "state": "Ohio",
+        "zip": "07466"
+    },
+    "contact": {
+        "phone": "(750)565-3725x6470",
+        "servicePhone": "800253473"
+    },
+    "birthday": "1909-09-12",
+    "ip": "188.212.163.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor affect fill cold carry hard town follow. Measure although out treatment maintain everything. Future service laugh. Usually compare positive give see mouth if star.",
+        "bio": "View bag here statement.\nBeat sometimes many artist resource instead admit. Either democratic then training see central. Source try list me always drive protect."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Alejandra Ibarra",
+    "age": 111,
+    "address": {
+        "street": "Obrien Trafficway",
+        "city": "West Earlshire",
+        "state": "Michigan",
+        "zip": "97540"
+    },
+    "contact": {
+        "phone": "001-343-753-8278x704",
+        "servicePhone": "800735142"
+    },
+    "birthday": "1914-17-07",
+    "ip": "111.132.117.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Little indeed low work him sport. Age start data appear marriage section. Avoid paper others clear want beat agent actually.",
+        "bio": "Score professor sign finish fall system. Former response free. Into treatment ever cold network fine."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}

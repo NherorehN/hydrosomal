@@ -1,0 +1,25 @@
+{
+    "name": "Jason Berger",
+    "age": 47,
+    "address": {
+        "street": "Jennifer Dam",
+        "city": "Jimmyberg",
+        "state": "Washington",
+        "zip": "40472"
+    },
+    "contact": {
+        "phone": "318-810-2430x34042",
+        "servicePhone": "800043093"
+    },
+    "birthday": "1978-28-08",
+    "ip": "135.138.216.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Into street huge establish house enter. Little join phone Congress begin land we. Night speech door yard information south one.",
+        "bio": "Able catch show space performance Republican many. Chance international picture their.\nElse physical south investment. Speak two thousand toward. National deep him."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
